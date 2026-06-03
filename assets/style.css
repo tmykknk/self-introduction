@@ -1,0 +1,216 @@
+:root {
+    --nord-snow-0: #f8f9fb;
+    --nord-snow-1: #e5e9f0;
+    --nord-frost-1: #88c0d0;
+    --nord-frost-2: #8fbcbb;
+    --nord-frost-3: #5e81ac;
+    --nord-night-0: #2e3440;
+    --nord-night-3: #4c566a;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--nord-snow-0);
+    color: var(--nord-night-0);
+    line-height: 1.7;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.optima-font {
+    font-family: "Tenor Sans", sans-serif;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* --- Animations --- */
+.reveal {
+    opacity: 0;
+    /* transform の初期値を設定 */
+    transform: var(--reveal-from, translateY(20px));
+    transition:
+        opacity 1s cubic-bezier(0.2, 0.8, 0.2, 1),
+        transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: opacity, transform;
+}
+
+/* 各方向からの初期位置 */
+.reveal-left {
+    --reveal-from: translateX(-80px);
+}
+
+.reveal-right {
+    --reveal-from: translateX(80px);
+}
+
+.reveal-up {
+    --reveal-from: translateY(40px);
+}
+
+/* アクティブ時の状態 */
+.reveal.active {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+.no-js .reveal {
+    opacity: 1;
+    transform: none;
+}
+
+/* --- UI Components --- */
+.nav-link {
+    position: relative;
+    text-decoration: none;
+    color: var(--nord-night-3);
+    font-weight: 400;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--nord-frost-1);
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.mobile-menu-overlay {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+}
+
+nav:has(#menu-toggle-cb:checked) .mobile-menu-overlay {
+    max-height: 400px;
+}
+
+/* アニメーションの基本設定 */
+.line-top,
+.line-mid,
+.line-bot {
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+    transform-origin: center;
+}
+
+/* チェックが入った時（開いた時）のアニメーション */
+nav:has(#menu-toggle-cb:checked) .line-top {
+    transform: translateY(6px) rotate(45deg);
+}
+
+nav:has(#menu-toggle-cb:checked) .line-mid {
+    opacity: 0;
+}
+
+nav:has(#menu-toggle-cb:checked) .line-bot {
+    transform: translateY(-6px) rotate(-45deg);
+}
+
+.timeline-container {
+    position: relative;
+    padding-left: 2rem;
+}
+
+.timeline-container::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background-color: var(--nord-snow-1);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 3rem;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -2.35rem;
+    top: 0.5rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--nord-frost-1);
+    border: 2px solid #fff;
+}
+
+.skill-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    border-top: 4px solid var(--nord-snow-1);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.skill-card.workflow {
+    border-top-color: var(--nord-frost-2);
+}
+
+.skill-card.frontend {
+    border-top-color: var(--nord-frost-1);
+}
+
+.skill-card.ai {
+    border-top-color: var(--nord-frost-3);
+}
+
+.tech-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--nord-snow-0);
+    padding: 0.35rem 0.7rem;
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: var(--nord-night-3);
+    margin: 0.2rem;
+    border: 1px solid var(--nord-snow-1);
+}
+
+.loading-dots::after {
+    content: ".";
+    animation: dots 1.5s steps(5, end) infinite;
+}
+
+@keyframes dots {
+    0%,
+    20% {
+        content: ".";
+    }
+    40% {
+        content: "..";
+    }
+    60% {
+        content: "...";
+    }
+    80%,
+    100% {
+        content: "";
+    }
+}

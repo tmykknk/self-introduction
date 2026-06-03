@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tmykknk | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Tenor+Sans&family=Jost:ital,wght@0,300;0,400;1,300&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script>
+        document.documentElement.classList.remove("no-js");
+    </script>
+</head>
+
+<body class="antialiased">
+    <header class="sticky top-0 bg-white/90 backdrop-blur-md z-50 border-b border-slate-100">
+        <nav class="max-w-5xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-lg font-semibold tracking-tighter uppercase optima-font">
+                tmykknk
+            </div>
+
+            <!-- Desktop Navigation -->
+            <ul class="hidden md:flex space-x-10 text-xs tracking-widest uppercase">
+                <li><a href="#History" class="nav-link">History</a></li>
+                <li><a href="#timeline" class="nav-link">Timeline</a></li>
+                <li><a href="#skills" class="nav-link">Tech Stack</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden flex items-center">
+                <input type="checkbox" id="menu-toggle-cb" class="hidden" />
+                <label for="menu-toggle-cb" id="menu-toggle" class="p-2 z-50 cursor-pointer">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path class="line-top" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16"></path>
+                        <path class="line-mid" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 12h16"></path>
+                        <path class="line-bot" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 18h16"></path>
+                    </svg>
+                </label>
+
+                <div id="mobile-menu" class="mobile-menu-overlay bg-white border-b border-slate-100">
+                    <ul class="flex flex-col space-y-6 text-xs tracking-widest uppercase text-center py-8">
+                        <li>
+                            <a href="#History" onclick="
+                                        document.getElementById(
+                                            'menu-toggle-cb',
+                                        ).checked = false
+                                    ">History</a>
+                        </li>
+                        <li>
+                            <a href="#timeline" onclick="
+                                        document.getElementById(
+                                            'menu-toggle-cb',
+                                        ).checked = false
+                                    ">Timeline</a>
+                        </li>
+                        <li>
+                            <a href="#skills" onclick="
+                                        document.getElementById(
+                                            'menu-toggle-cb',
+                                        ).checked = false
+                                    ">Tech Stack</a>
+                        </li>
+                        <li>
+                            <a href="#contact" onclick="
+                                        document.getElementById(
+                                            'menu-toggle-cb',
+                                        ).checked = false
+                                    ">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-6 py-8">
+            <ul class="flex flex-col space-y-6 text-xs tracking-widest uppercase text-center">
+                <li>
+                    <a href="#History" class="mobile-nav-link">History</a>
+                </li>
+                <li>
+                    <a href="#timeline" class="mobile-nav-link">Timeline</a>
+                </li>
+                <li>
+                    <a href="#skills" class="mobile-nav-link">Tech Stack</a>
+                </li>
+                <li>
+                    <a href="#contact" class="mobile-nav-link">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-5xl mx-auto px-6 py-24 md:py-40 flex flex-col items-center text-center">
+        <div class="reveal active">
+            <!-- Heroは即時表示 -->
+            <svg class="w-24 h-24 mb-10 mx-auto" viewBox="0 0 100 100" fill="none">
+                <path d="M20 80L50 30L80 80" stroke="#88C0D0" stroke-width="1.5" stroke-linejoin="round" />
+                <path d="M40 80L55 55L70 80" stroke="#8FBCBB" stroke-width="1.5" stroke-linejoin="round" />
+                <circle cx="80" cy="25" r="5" fill="#EBCB8B" opacity="0.6" />
+            </svg>
+            <h1 class="text-4xl md:text-6xl font-bold mb-8 text-slate-800 leading-tight">
+                Engineering with<br /><span class="font-light text-slate-400">Pure Precision.</span>
+            </h1>
+            <p class="text-lg text-slate-500 max-w-xl mb-12 font-light mx-auto">
+                A software engineer focused on modern workflows, AI
+                integration, and high-efficiency business automation.
+            </p>
+            <a href="#contact"
+                class="bg-slate-800 text-white px-10 py-4 text-xs tracking-widest uppercase hover:bg-slate-700 transition-all inline-block">Inquire</a>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="History" class="bg-white py-24 border-y border-slate-100 overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col-reverse md:grid md:grid-cols-2 gap-16">
+            <div class="reveal reveal-left">
+                <span class="text-xs uppercase tracking-[0.3em] text-blue-400 font-semibold mb-4 block">History</span>
+                <h2 class="text-4xl font-bold mb-6">The Journey</h2>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    Born and raised in Fukuoka, JAPAN.<br />
+                    When I was 18, I went to university in Okinawa.<br />
+                    At university, I mainly studied English and tourism.<br />
+                    During my student years, I worked part-time at Uniqlo
+                    and even passed a promotion exam, which is rare for a
+                    student.<br />
+                    After graduating, I worked two part-time jobs for a
+                    year, and then I worked in passenger handling for an
+                    airline for three years.<br />
+                    After that, returning to Fukuoka and working several
+                    part-time and temporary jobs, I studied web design for
+                    three months at a vocational training school.<br />
+                    Then I moved to Tokyo and worked for two companies that
+                    operated their own e-commerce websites.<br />
+                    I was thinking about changing jobs when the COVID-19
+                    pandemic hit. I decided to return to Fukuoka and changed
+                    jobs to a company that acts as an intermediary for the
+                    hometown tax donation system.<br />
+                    Currently, I work as an in-house systems engineer,
+                    developing business improvement tools, managing the
+                    internal help desk, and serving as an IT administrator.
+                </p>
+            </div>
+            <div class="relative reveal reveal-right md:mt-24">
+                <img class="rounded-3xl" src="assets/me.png" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="max-w-4xl mx-auto px-6 py-24">
+        <div class="mb-16 reveal reveal-up">
+            <span class="text-xs uppercase tracking-[0.3em] text-blue-400 font-semibold mb-4 block">Timeline</span>
+            <h2 class="text-4xl font-bold">Work Experience</h2>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline-item reveal reveal-left">
+                <div class="timeline-dot"></div>
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest">2021~</span>
+                <h3 class="text-xl font-bold mt-1">
+                    Intermediary for the Furusato Nozei
+                </h3>
+                <p class="text-slate-500 mt-2 text-sm max-w-2xl font-light">
+                    I support local governments as an intermediary for the
+                    “Furusato Nozei” (Hometown Tax Donation) program. As an
+                    in-house systems engineer, I am responsible for system
+                    development and operations, help desk support, and
+                    device management.
+                </p>
+            </div>
+            <div class="timeline-item reveal reveal-left">
+                <div class="timeline-dot"></div>
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest">2015~2021</span>
+                <h3 class="text-xl font-bold mt-1">
+                    E-commerce administration
+                </h3>
+                <p class="text-slate-500 mt-2 text-sm max-w-2xl font-light">
+                    I was responsible for product master data entry, image
+                    editing, newsletter creation and distribution, and page
+                    updates on the e-commerce sites of two companies.<br />
+                    In 2019, We received the “Shoes Category Award” at the
+                    Rakuten Shop of the Year Awards.
+                </p>
+            </div>
+            <div class="timeline-item reveal reveal-left">
+                <div class="timeline-dot"></div>
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest">2012~2015</span>
+                <h3 class="text-xl font-bold mt-1">
+                    Part-time & Study Web Design
+                </h3>
+                <p class="text-slate-500 mt-2 text-sm max-w-2xl font-light">
+                    After working as a part-timer or temporary employee, I
+                    studied web design at a vocational training school for
+                    three months.
+                </p>
+            </div>
+            <div class="timeline-item reveal reveal-left">
+                <div class="timeline-dot"></div>
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest">2009~2012</span>
+                <h3 class="text-xl font-bold mt-1">
+                    Airline Ground Staff (Domestic)
+                </h3>
+                <p class="text-slate-500 mt-2 text-sm max-w-2xl font-light">
+                    In addition to assisting passengers at boarding gates
+                    and check-in counters, I also served as a shift leader.
+                </p>
+            </div>
+            <div class="timeline-item reveal reveal-left">
+                <div class="timeline-dot"></div>
+                <span class="text-xs font-semibold text-slate-400 uppercase tracking-widest" assets>2005~2009</span>
+                <h3 class="text-xl font-bold mt-1">
+                    UNIQLO staff (including while university)
+                </h3>
+                <p class="text-slate-500 mt-2 text-sm max-w-2xl font-light">
+                    I was responsible for customer service and sales on the
+                    sales floor, cleaning, operating the cash register,
+                    hemming, and restocking and displaying merchandise.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Consultant Section -->
+    <section id="ai-consultant" class="max-w-5xl mx-auto px-6 py-24">
+        <div class="bg-slate-50 border border-slate-100 p-8 md:p-12 rounded-2xl reveal reveal-up">
+            <div class="mb-8">
+                <span class="text-[10px] uppercase tracking-[0.4em] text-blue-500 font-bold mb-4 block">Interactive
+                    Feature</span>
+                <h2 class="text-3xl font-bold mb-4">
+                    ✨ AI Project Consultant
+                </h2>
+                <p class="text-slate-600 font-light text-sm">
+                    Thinking of a project? Type your business needs
+                    below!!<br />
+                    My AI assistant will analyze my skill set to suggest the
+                    best technical approach.
+                </p>
+            </div>
+
+            <div class="flex flex-col gap-4">
+                <textarea id="client-query" placeholder="e.g., I want to build a automation tool..."
+                    class="w-full p-4 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-400 transition-all font-light text-sm bg-white"
+                    rows="3"></textarea>
+                <button disabled onclick="askGemini()" id="ask-btn"
+                    class="bg-slate-800 text-white py-2 px-4 rounded uppercase disabled:opacity-50 disabled:cursor-not-allowed">
+                    Sorry, currently under development.
+                </button>
+            </div>
+
+            <div id="ai-response-container" class="mt-8 hidden p-6 bg-white rounded-lg border border-slate-100">
+                <div id="ai-loading" class="hidden text-sm text-slate-500 font-light">
+                    Analyzing skills and crafting a proposal<span class="loading-dots"></span>
+                </div>
+                <div id="ai-result" class="text-sm text-slate-700 font-light leading-relaxed whitespace-pre-wrap"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills/Tech Stack Section -->
+    <section id="skills" class="bg-slate-50 py-24 border-y border-slate-100 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 reveal reveal-up">
+                <span class="text-xs uppercase tracking-[0.3em] text-blue-400 font-semibold mb-4 block">Tech
+                    Stack</span>
+                <h2 class="text-4xl font-bold">Development Experience</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="skill-card workflow reveal reveal-left">
+                    <div class="mb-6 flex items-center gap-3">
+                        <svg class="w-6 h-6 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                        </svg>
+                        <h3 class="text-sm font-bold optima-font text-slate-500">
+                            Workflow & OS
+                        </h3>
+                    </div>
+                    <div class="flex flex-wrap">
+                        <span class="tech-badge">mise</span><span class="tech-badge">uv</span><span
+                            class="tech-badge">pnpm</span><span class="tech-badge">Node.js</span><span
+                            class="tech-badge">DDEV</span><span class="tech-badge">colima</span><span
+                            class="tech-badge">Ubuntu</span><span class="tech-badge">macOS</span>
+                    </div>
+                </div>
+
+                <div class="skill-card frontend reveal reveal-up">
+                    <div class="mb-6 flex items-center gap-3">
+                        <svg class="w-6 h-6 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                        <h3 class="text-sm font-bold optima-font text-slate-500">
+                            Frontend & Framework
+                        </h3>
+                    </div>
+                    <div class="flex flex-wrap">
+                        <span class="tech-badge">JS / TS</span>
+                        <span class="tech-badge">Vue</span><span class="tech-badge">Vite</span><span
+                            class="tech-badge">Tailwind CSS</span><span class="tech-badge">WXT</span>
+                        <span class="tech-badge">WordPress</span>
+                    </div>
+                </div>
+
+                <div class="skill-card ai reveal reveal-right">
+                    <div class="mb-6 flex items-center gap-3">
+                        <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        <h3 class="text-sm font-bold optima-font text-slate-500">
+                            AI & Automation
+                        </h3>
+                    </div>
+                    <div class="flex flex-wrap">
+                        <span class="tech-badge">Ollama</span><span class="tech-badge">Gemini</span><span
+                            class="tech-badge">Python</span><span class="tech-badge">Selenium</span><span
+                            class="tech-badge">Colab</span><span class="tech-badge">GAS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-slate-900 text-white py-32 text-center">
+        <div class="max-w-3xl mx-auto px-6 reveal reveal-up">
+            <h2 class="text-4xl font-bold mb-8 optima-font">
+                Let's build something efficient
+            </h2>
+            <p class="text-slate-400 mb-12 font-light">
+                Available for projects focused on automation, AI
+                integration, and modern web infrastructure.
+            </p>
+            <a
+                    href="mailto:hello@example.com"
+                    class="text-2xl font-light border-b border-slate-700 pb-2 hover:text-blue-300 transition-all inline-block"
+                    >example@me.com</a
+                >
+            <div class="mt-16 flex justify-center space-x-6">
+                <!-- LinkedIn Icon -->
+                <a href="#"
+                    class="text-slate-400 hover:text-slate-800 transition-colors">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                    </svg>
+                </a>
+                <!-- GitHub Icon -->
+                <a
+                        href="#"
+                        class="text-slate-400 hover:text-slate-800 transition-colors"
+                    >
+                        <svg
+                            class="w-6 h-6 fill-current"
+                            viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.43.372.823 1.102.823 2.222 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                            />
+                        </svg>
+                    </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-[10px] tracking-[0.2em] text-slate-400">
+        &copy; Created Gemini & me.
+    </footer>
+
+    <script src="assets/main.js" defer></script>
+</body>
+
+</html>
